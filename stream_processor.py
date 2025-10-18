@@ -404,5 +404,3 @@ def analyze_video_file(model_coco: YOLO, source_path: str, vehicle_classes: Opti
         "annotatedFrames": int(frames_written),
         "annotatedOutputPath": selected_output_path or "",
     }
-
-
